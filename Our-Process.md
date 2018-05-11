@@ -1,3 +1,5 @@
+
+
 So we got to work, we made a list of materials and links as to where they could be found follows:
 * Mechanical Typewriter - https://www.etsy.com/listing/602250415/royal-signet-travel-typewriter-slate?ga_order=most_relevant&ga_search_type=all&ga_view_type=gallery&ga_search_query=typewriter&ref=sr_gallery-1-5 
 * Cheap, small pressure (push, pressure, electrical) sensors
