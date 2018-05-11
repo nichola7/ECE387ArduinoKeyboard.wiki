@@ -1,0 +1,1 @@
+So we finished that project with as much functionality as could get. The code will be uploaded to this wiki and will show how we have our keyboard working. A demonstration of the working keyboard can be found at this link on [YouTube](https://www.youtube.com/watch?v=W8hBRJdEFV8&feature=youtu.be)
