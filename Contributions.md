@@ -1,0 +1,1 @@
+Storm Nicholson made the contributions of wiring and coding the keyboard with the Arduino, as well as assembling and writing much of this wiki
