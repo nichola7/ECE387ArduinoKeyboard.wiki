@@ -13,8 +13,8 @@ We were already in the possession of the Raspberry Pi 3 and Arduino mega. We nee
 
 We started to work on that design, however the components, specifically the wires and buttons that we were using were not study enough to handle typing and unable to handle the setup we created. So the typewriter aspect was unable to continue.
 
-So we got creative. Using many push buttons, wires, and breadboards we created a keyboard ourselves using this Arduino [tutorial](https://www.arduino.cc/en/Tutorial/Button).
-In order to save a wire being used we additionally used the Arduino Mega's functionality of INPUT_PULLUP Mode. This allows for internal resistors on the Arduino Mega to be used so we did not have to add a resistor to the button, just power and a ground. A Diagram on how that system follows as well as a link to the INPUT_PULLUP [tutorial](https://www.arduino.cc/en/Tutorial/InputPullupSerial). The image is replicated approximately 40 times for each button on our keyboard. 
+So we got creative. Using many push buttons, wires, and breadboards we created a keyboard ourselves using this Arduino [tutorial](https://www.arduino.cc/en/Tutorial/Button) Accessed 5/5/2018.
+In order to save a wire being used we additionally used the Arduino Mega's functionality of INPUT_PULLUP Mode. This allows for internal resistors on the Arduino Mega to be used so we did not have to add a resistor to the button, just power and a ground. A Diagram on how that system follows as well as a link to the INPUT_PULLUP [tutorial](https://www.arduino.cc/en/Tutorial/InputPullupSerial) Accessed 5/6/2018. The image is replicated approximately 40 times for each button on our keyboard. 
 
 ![](https://www.arduino.cc/en/uploads/Tutorial/inputPullupButton.png)
 
