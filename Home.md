@@ -1,0 +1,2 @@
+# Welcome to the ECE387ArduinoKeyboard wiki!
+For our group project for our ECE 387 class our group proposed a project to create an external keyboard using a mechanical typewriter. This typewriter would connect to a computer wirelessly and still maintain functionality. The final project was not able to use the mechanical typewriter in the end but the end result was a working keyboard that communicate to an external computer. Here's how we got there.
