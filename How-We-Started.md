@@ -1,4 +1,4 @@
 # Our Original Proposal
 ## Here is our original proposal on the project to get a sense on where we wanted the project to go and how that contrasts with where the project finished. 
 For our group project, we will be taking a mechanical typewriter and turning it into a wireless keyboard while still leaving intact the normal operation of the typewriter. We are going to connect sensors to all the key arms of the typewriter and use a raspberry pi to read in all of the keystrokes. We will then connect the raspberry pi to a computer using a usb wifi dongle. When in operation all the user will have to do is turn on the raspberry pi and connect the wifi dongle and then the typewriter will function as a normal keyboard. When the system is turned off, the typewriter will still maintain its original functionality and be able to type on a normal sheet of paper as it would have originally.
-![](ECE387ArduinoKeyboard/2016x1512.jpeg.9240c7b87caa4992b6fbd308a448c478.jpg)
+![](https://raw.githubusercontent.com/nichola7/ECE387ArduinoKeyboard/master/2016x1512.jpeg.9240c7b87caa4992b6fbd308a448c478.jpg)
