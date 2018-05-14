@@ -3,3 +3,5 @@ Storm Nicholson made the contributions of wiring and coding the keyboard with th
 Scott Nicholson made the contributions of wiring and coding the keyboard with the Arduino Uno as well as serving as team lead in terms of communications. 
 
 Matthew Bell made contribution of writing the python code for the raspberry pi and the client computer.
+
+Matthew Slavney made the physical keyboard interface and wiring.
